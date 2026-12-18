@@ -18,7 +18,6 @@
   <a href="https://angelitodecatoria.com/resume/Angelito_Decatoria_III_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/link-resume-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/v2/link-resume-light.svg" /><img src="./assets/v2/link-resume-dark.svg" height="36" align="absmiddle" alt="Resume" /></picture></a>
 </p>
 
-<br />
 <!--
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-about-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/v2/title-about-light.svg" /><img src="./assets/v2/title-about-dark.svg" width="880" alt="About me" /></picture>
 
